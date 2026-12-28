@@ -13,7 +13,7 @@
 				"folderPath": "rawdata-tokyo",
 				"container": "raw-data-japan"
 			},
-			"columnDelimiter": ",",
+			"columnDelimiter": "\t",
 			"escapeChar": "\\",
 			"firstRowAsHeader": false,
 			"quoteChar": "\""
