@@ -1,0 +1,27 @@
+{
+	"name": "SourceDataset_lq7",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "HttpServer1",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "DelimitedText",
+		"typeProperties": {
+			"location": {
+				"type": "HttpServerLocation"
+			},
+			"columnDelimiter": ",",
+			"rowDelimiter": "\n",
+			"escapeChar": "\\",
+			"firstRowAsHeader": true,
+			"quoteChar": null
+		},
+		"schema": [
+			{
+				"name": "  data-color-mode=\"auto\" data-light-theme=\"light\" data-dark-theme=\"dark\"",
+				"type": "String"
+			}
+		]
+	}
+}
